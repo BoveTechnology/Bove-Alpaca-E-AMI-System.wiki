@@ -279,6 +279,6 @@ Frontend Version 2.31.1 and Backend Version 4.18.1 released with the following n
 ### Updates
 * Update Meter Detail/Overview UI;
 
-## FE_Version2311
+## FE_Version2312
 ### Updates
 * Disable editing of DecimalPlace properties

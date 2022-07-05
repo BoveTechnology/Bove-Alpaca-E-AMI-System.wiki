@@ -1,4 +1,7 @@
 # June 28, 2022
+[FE Version 2.31.2](#fe_version2312)
+
+# June 28, 2022
 [FE Version 2.31.1](#fe_version2311)
 [BE Version 4.18.1](#be_version4181)
 
@@ -275,3 +278,7 @@ Frontend Version 2.31.1 and Backend Version 4.18.1 released with the following n
 * Added a valve control state(75%open)
 ### Updates
 * Update Meter Detail/Overview UI;
+
+## FE_Version2311
+### Updates
+* Disable editing of DecimalPlace properties
